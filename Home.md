@@ -7,34 +7,34 @@ Welcome to the pages-for-RL-and-ADP wiki!
 * Richard S. Sutton and Andrew G. Barto 写的[Reinforcement Learning: An Introduction，second edition](http://www.incompleteideas.net/book/the-book.html)，本书全面介绍了强化学习基础。以及[书中实验复现](https://github.com/ShangtongZhang/reinforcement-learning-an-introduction);
 * Csaba Szepesvári写的[Algorithms for Reinforcement Learning](https://sites.ualberta.ca/~szepesva/RLBook.html)，适合作为入门以及日常handbook使用;
 * Sham M. Kakade 等人的新书稿，尚未完成（目前是2019年10月27日的更新版本）：[Reinforcement Learning: Theory and Algorithms](https://rltheorybook.github.io/)，其内容将会覆盖最近提出的各种重要RL及DRL方法，侧重理论介绍，是本好书。和Kakade发的论文一样，属于精品.
-* Stephen Boyd 等人写的Applied Linear Algebra 和 Convex Optimization, 链接分别为1）Introduction to Applied Linear Algebra - Vectors, Matrices, and Least Squares，2）Convex Optimization - Boyd and Vandenberghe 
+* Stephen Boyd 等人写的[Applied Linear Algebra](https://web.stanford.edu/~boyd/vmls/) 和 [Convex Optimization](https://web.stanford.edu/~boyd/cvxbook/)
 * Trevor Hastie等人写的[Statistical Learning with Sparsity:The Lasso and Generalizations](http://web.stanford.edu/~hastie/StatLearnSparsity/index.html); 
 * Lan Goodfellow等人写的[Deep Learning](http://www.deeplearningbook.org/)；
-* D.P. Bertsekas写过很多关于优化、动态规划和强化学习的书，Nonlinear Programming，Neuro Dynamic Programming，Reinforcement Learning and Optimal Control等都是不错的书。[书籍介绍参见作者的个人主页](http://web.mit.edu/dimitrib/www/books.htm)
+* D.P. Bertsekas写过很多关于优化、动态规划和强化学习的书，Nonlinear Programming，Neuro Dynamic Programming，Reinforcement Learning and Optimal Control等都是不错的书。书籍介绍参见作者的[个人主页](http://web.mit.edu/dimitrib/www/books.htm)
 * Christopher M. Bishop写的[Pattern Recognition and Machine Learning](https://www.microsoft.com/en-us/research/people/cmbishop/prml-book/) 
 * Shai Shalev-Shwartz， Shai Ben-David 的合著，[Understanding Machine Learning: From Theory to Algorithms](https://www.cse.huji.ac.il/~shais/UnderstandingMachineLearning/index.html)
 
 ### 2. 综述
 
-* 策略评价算法综述：Christoph Dann, Gerhard Neumann and Jan Petters, Policy Evaluation with Temporal Differences: A Survey and Comparison，Journal of Machine Learning Research 15 (2014) 809-883，并且在github上有对应的代码实现，见本文五（7）。
-* AC方法综述：Ivo Grondman, Lucian Bus¸oniu, Gabriel A. D. Lopes, and Robert Babuˇska,  A Survey of Actor-Critic Reinforcement Learning: Standard and Natural Policy Gradients，IEEE TRANSACTIONS ON SYSTEMS, MAN, AND CYBERNETICS—PART C: APPLICATIONS AND REVIEWS, VOL. 42, NO. 6, NOV 2012.
-* 深度强化学习综述：Yuxi Li, Deep Reinforcement Learning: an Overview, arXiv, 26 Nov 2018, 论文链接，Deep Reinforcement Learning: An Overview，此外，该作者还写了一篇强化学习应用综述：Yuxi Li, Reinforcement Learning Applications,arXiv,Aug 2019, 论文链接，Reinforcement Learning Applications
-* 批次强化学习中的特征选择与学习：De-Rong Liu Hong-Liang Li Ding Wang, Feature Selection and Feature Learning for High-dimensional Batch Reinforcemen Learning: A Survey，International Journal of Automation and Computing，12(3), June 2015, 229-242.
-* 连续动作空间策略搜索，Sigaud, Olivier and Freek Stulp. Policy search in continuous action domains: an overview, Neural Networks , 2018，链接https://arxiv.org/pdf/1803.04706.pdf
-* 贝叶斯强化学习，Mohammad Ghavamzadeh, Shie Mannor, Joelle Pineau and Aviv Tamar，Bayesian Reinforcement Learning: A Survey，arXiv, 14 Sep 2016, 论文链接Bayesian Reinforcement Learning: A Survey
-* 逆强化学习（inverse RL）:  Saurabh Arora and Prashant Doshi, A Survey of Inverse Reinforcement Learning: Challenges, Methods and Progress, arXiv, 18 Jun 2018.
+* 策略评价算法综述：[Christoph Dann, Gerhard Neumann and Jan Petters, Policy Evaluation with Temporal Differences: A Survey and Comparison，Journal of Machine Learning Research 15 (2014) 809-883](http://jmlr.csail.mit.edu/papers/v15/dann14a.html)，并且在github上有对应的[代码实现](https://github.com/chrodan/tdlearn)。
+* AC方法综述：[Ivo Grondman, Lucian Bus¸oniu, Gabriel A. D. Lopes, and Robert Babuˇska,  A Survey of Actor-Critic Reinforcement Learning: Standard and Natural Policy Gradients，IEEE TRANSACTIONS ON SYSTEMS, MAN, AND CYBERNETICS—PART C: APPLICATIONS AND REVIEWS, VOL. 42, NO. 6, NOV 2012.](https://ieeexplore.ieee.org/document/6392457/)
+* 深度强化学习综述：[Yuxi Li, Deep Reinforcement Learning: an Overview, arXiv, 26 Nov 2018](https://arxiv.org/abs/1701.07274).
+* 批次强化学习中的特征选择与学习：[De-Rong Liu Hong-Liang Li Ding Wang, Feature Selection and Feature Learning for High-dimensional Batch Reinforcemen Learning: A Survey，International Journal of Automation and Computing，12(3), June 2015, 229-242.](https://link.springer.com/article/10.1007/s11633-015-0893-y)
+* 连续动作空间策略搜索，[Sigaud, Olivier and Freek Stulp. Policy search in continuous action domains: an overview, Neural Networks , 2018](https://arxiv.org/pdf/1803.04706.pdf)
+* 贝叶斯强化学习，[Mohammad Ghavamzadeh, Shie Mannor, Joelle Pineau and Aviv Tamar，Bayesian Reinforcement Learning: A Survey，arXiv, 14 Sep 2016](https://arxiv.org/abs/1609.04436)
+* 逆强化学习（inverse RL）:  [Saurabh Arora and Prashant Doshi, A Survey of Inverse Reinforcement Learning: Challenges, Methods and Progress, arXiv, 18 Jun 2018.](https://arxiv.org/abs/1806.06877)
 
 ### 3. 课程
 
-* Andrew Ng 在Cousera的机器学习：Machine Learning | Coursera，以及深度学习网易云课堂，他原先在斯坦福大学录的cs229机器学习很经典。
-* David Silver的强化学习：https://www.bilibili.com/video/av24060851
-* Stephen Boyd 的凸优化：https://www.bilibili.com/video/av8907218/，课程主页：Convex Optimization - Boyd and Vandenberghe
-* Hung-yi Lee的机器学习：课程主页Hung-yi Lee，b站机器学习2019视频https://www.bilibili.com/video/av46561029/
-* Dimitri P. Bertsekas的强化学习与最优控制：http://web.mit.edu/dimitrib/www/RLbook.html
-* 林田轩的机器学习基石：https://www.bilibili.com/video/av12463015/
-* 斯坦福大学cs229机器学习：Machine Learning
-* 伯克利大学cs294深度强化学习：https://www.bilibili.com/video/av21501169/ ，cs204-112 fal-2018课程主页：http://rail.eecs.berkeley.edu/deeprlcourse-fa18/
-* 伯克利大学cs287先进机器人，CS287 Fall 2015
+* Andrew Ng 在Cousera的[机器学习](https://www.coursera.org/learn/machine-learning)，以及网易云课堂上的[深度学习](https://mooc.study.163.com/smartSpec/detail/1001319001.htm)，他原先在斯坦福大学录的cs229机器学习很经典。
+* David Silver的[强化学习](https://www.bilibili.com/video/av24060851)
+* Stephen Boyd 的[凸优化](https://www.bilibili.com/video/av8907218/)，[课程主页](https://web.stanford.edu/~boyd/cvxbook/);
+* Hung-yi Lee的机器学习：[课程主页](http://speech.ee.ntu.edu.tw/~tlkagk/courses_ML17.html)，[b站机器学习2019视频](https://www.bilibili.com/video/av46561029/)
+* Dimitri P. Bertsekas的[强化学习与最优控制](http://web.mit.edu/dimitrib/www/RLbook.html)
+* 林田轩的[机器学习基石](https://www.bilibili.com/video/av12463015/)
+* 斯坦福大学(cs229机器学习)[http://cs229.stanford.edu/syllabus.html]
+* 伯克利大学[cs294深度强化学习](https://www.bilibili.com/video/av21501169/),[cs204-112 fal-2018课程主页](http://rail.eecs.berkeley.edu/deeprlcourse-fa18/)
+* 伯克利大学[cs287先进机器人](https://people.eecs.berkeley.edu/~pabbeel/cs287-fa15/)
 
 ### 4.博客等
 
