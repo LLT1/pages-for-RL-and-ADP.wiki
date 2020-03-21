@@ -2,7 +2,7 @@ Welcome to the pages-for-RL-and-ADP wiki!
 ### 强化学习/自适应动态规划资料整理 
 前言：过去几年学习强化学习（Reinforcement Learning，RL）的过程中，得到不少博客，文章，公开课等的指导，受益良多。现在把自己看过的参考资料（网上能找到的）系统地归纳一下，作为几年来自己学习的一个总结。若能帮助到别人，也是一件好事。以下资料（以强化学习为主，机器学习等为辅）仅小结了强化学习丰富研究内容的冰山一角，仅供参考，欢迎补充。本文为个人总结，主要是以model-free RL方面的研究为主，将会持续更新。
 
-1. books for RL and ML
+### 1. books for RL and ML
 
 * Richard S. Sutton and Andrew G. Barto 写的[Reinforcement Learning: An Introduction，second edition](http://www.incompleteideas.net/book/the-book.html)，本书全面介绍了强化学习基础。以及[书中实验复现](https://github.com/ShangtongZhang/reinforcement-learning-an-introduction);
 * Csaba Szepesvári写的[Algorithms for Reinforcement Learning](https://sites.ualberta.ca/~szepesva/RLBook.html)，适合作为入门以及日常handbook使用;
@@ -14,7 +14,7 @@ Welcome to the pages-for-RL-and-ADP wiki!
 * Christopher M. Bishop写的Pattern Recognition and Machine Learning，链接Christopher Bishop at Microsoft Research 
 * Shai Shalev-Shwartz， Shai Ben-David 的合著，Understanding Machine Learning: From Theory to Algorithms，链接https://www.cse.huji.ac.il/~shais/UnderstandingMachineLearning/index.html
 
-2. 综述
+### 2. 综述
 
 * 策略评价算法综述：Christoph Dann, Gerhard Neumann and Jan Petters, Policy Evaluation with Temporal Differences: A Survey and Comparison，Journal of Machine Learning Research 15 (2014) 809-883，并且在github上有对应的代码实现，见本文五（7）。
 * AC方法综述：Ivo Grondman, Lucian Bus¸oniu, Gabriel A. D. Lopes, and Robert Babuˇska,  A Survey of Actor-Critic Reinforcement Learning: Standard and Natural Policy Gradients，IEEE TRANSACTIONS ON SYSTEMS, MAN, AND CYBERNETICS—PART C: APPLICATIONS AND REVIEWS, VOL. 42, NO. 6, NOV 2012.
@@ -24,7 +24,7 @@ Welcome to the pages-for-RL-and-ADP wiki!
 * 贝叶斯强化学习，Mohammad Ghavamzadeh, Shie Mannor, Joelle Pineau and Aviv Tamar，Bayesian Reinforcement Learning: A Survey，arXiv, 14 Sep 2016, 论文链接Bayesian Reinforcement Learning: A Survey
 * 逆强化学习（inverse RL）:  Saurabh Arora and Prashant Doshi, A Survey of Inverse Reinforcement Learning: Challenges, Methods and Progress, arXiv, 18 Jun 2018.
 
-3. 课程
+### 3. 课程
 
 * Andrew Ng 在Cousera的机器学习：Machine Learning | Coursera，以及深度学习网易云课堂，他原先在斯坦福大学录的cs229机器学习很经典。
 * David Silver的强化学习：https://www.bilibili.com/video/av24060851
@@ -36,7 +36,7 @@ Welcome to the pages-for-RL-and-ADP wiki!
 * 伯克利大学cs294深度强化学习：https://www.bilibili.com/video/av21501169/ ，cs204-112 fal-2018课程主页：http://rail.eecs.berkeley.edu/deeprlcourse-fa18/
 * 伯克利大学cs287先进机器人，CS287 Fall 2015
 
-4.博客等
+### 4.博客等
 
 * OpenAI 的Spinning Up in RL, 其内容是从强化学习到深度强化学习的educational resource，内容相当全面，资料涵盖了从基本概念到关键论文再到动手实践方方面面，链接Welcome to Spinning Up in Deep RL!
 * lilianweng 的博客内容是对RL的梳理，并有其他方向的介绍及总结。博客主页见Lil'Log，下面两个是RL方面很好的博客（1）RL基础见链接 A (Long) Peek into Reinforcement Learning；（2）策略梯度总结见链接 Policy Gradient Algorithms
@@ -50,7 +50,7 @@ Welcome to the pages-for-RL-and-ADP wiki!
 * ECKai 的多智能体强化学习入门系列，梳理清晰，紧抓核心，链接ECKai：多智能体强化学习入门（一）——基础知识与博弈。可以结合书2013年的书《Multi-Agent Machine Learning: A Reinforcement Learning》一起看, 其中文译本:《多智能体机器学习：强化学习方法》，请留意该书不包括最近几年的新进展。
 * 深度强化学习实验室(DeepRL-Lab)的DRL总结， 包括："[1]全面的深度强化学习书籍、资料、综述等学习资源; [2]. 阐述深度强化学习的基本原理、前沿算法、场景应用、竞赛分析、论文分享等专业知识; [3]. 分享最前沿的业界动态和行业发展趋势。[4]. 成为所有深度强化学习领域的研究者与爱好者交流平台"（以上四点，引用自其GitHub主页），支撑团队强大，总结相当全面，可以当DRL日常浏览资料。链接NeuronDance/DeepRL
 
-5. python学习，强化学习代码实现、预训练Agent及工具箱
+### 5. python学习，强化学习代码实现、预训练Agent及工具箱
 
 * OpenAI baseline，openai/baselines
 * rllab，Welcome to rllab，Github网址rll/rllab
@@ -65,7 +65,7 @@ S-RL Toolbox: Reinforcement Learning (RL) and State Representation Learning (SRL
 * UC 伯克利大学的Bair研究小组的并行深度强化学习开源项目（in Pytorch），用于解决中小规模的RL问题（例如OpenAI Five 打DOTA，用100个GPU并行训练）：astooke/rlpyt，简介博客网址：rlpyt: A Research Code Base for Deep Reinforcement Learning in PyTorch
 * 骆昊的Python-100-Days，学python的好教材，链接jackfrued/Python-100-Days
 
-6.个人或研究团队主页
+### 6.个人或研究团队主页
 
 个人：
 * Richard S. Sutton，提出TD等一系列重要算法及RL理论构建，链接Rich Sutton's Home Page
@@ -93,7 +93,8 @@ S-RL Toolbox: Reinforcement Learning (RL) and State Representation Learning (SRL
 * Remi Munos，链接Remi Munos
 * Thomas Degris，提出off-policy AC，链接Thomas Degris' Home Page
 * Shun-ichi Amari, 提出Natural gradient，dblp研究主页https://dblp.uni-trier.de/pers/hd/a/Amari:Shun=ichi
--国外团队：
+
+国外团队：
 * DeepMind，https://deepmind.com/about
 * UC 伯克利大学的Bair研究小组，Berkeley Artificial Intelligence Research Lab
 * OpenAI，OpenAI
