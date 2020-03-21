@@ -32,43 +32,38 @@ Welcome to the pages-for-RL-and-ADP wiki!
 * Hung-yi Lee的机器学习：[课程主页](http://speech.ee.ntu.edu.tw/~tlkagk/courses_ML17.html)，[b站机器学习2019视频](https://www.bilibili.com/video/av46561029/)
 * Dimitri P. Bertsekas的[强化学习与最优控制](http://web.mit.edu/dimitrib/www/RLbook.html)
 * 林田轩的[机器学习基石](https://www.bilibili.com/video/av12463015/)
-* 斯坦福大学(cs229机器学习)[http://cs229.stanford.edu/syllabus.html]
+* 斯坦福大学[cs229机器学习](http://cs229.stanford.edu/syllabus.html)
 * 伯克利大学[cs294深度强化学习](https://www.bilibili.com/video/av21501169/),[cs204-112 fal-2018课程主页](http://rail.eecs.berkeley.edu/deeprlcourse-fa18/)
 * 伯克利大学[cs287先进机器人](https://people.eecs.berkeley.edu/~pabbeel/cs287-fa15/)
 
 ### 4.博客等
 
-* OpenAI 的Spinning Up in RL, 其内容是从强化学习到深度强化学习的educational resource，内容相当全面，资料涵盖了从基本概念到关键论文再到动手实践方方面面，链接Welcome to Spinning Up in Deep RL!
-* lilianweng 的博客内容是对RL的梳理，并有其他方向的介绍及总结。博客主页见Lil'Log，下面两个是RL方面很好的博客（1）RL基础见链接 A (Long) Peek into Reinforcement Learning；（2）策略梯度总结见链接 Policy Gradient Algorithms
-* 张楚珩的知乎专栏《强化学习前沿》，解读RL前沿论文，思路很清晰，链接强化学习前沿
-* Jonathan Hui 的博客也不错，内容更多的是关于深度学习、强化学习最新进展的一些方法解读及实现。链接Jonathan Hui blog
-* 爱可可爱生活的微博，其内容是论文及其他与研究相关资料的推荐
-* 田渊栋的知乎专栏，其内容是研究生活、想法等的分享，对于想要从事研究工作的人很有参考价值，链接远东轶事。
-* The Gradient，其内容是人工智能最新研究介绍，链接The Gradient
-* GradientScience，其内容集中于深度学习及机器学习领域，链接gradient science
-* Sébastien Bubeck的博客内容是对各种学习、优化算法介绍，链接Sebastien Bubeck
-* ECKai 的多智能体强化学习入门系列，梳理清晰，紧抓核心，链接ECKai：多智能体强化学习入门（一）——基础知识与博弈。可以结合书2013年的书《Multi-Agent Machine Learning: A Reinforcement Learning》一起看, 其中文译本:《多智能体机器学习：强化学习方法》，请留意该书不包括最近几年的新进展。
-* 深度强化学习实验室(DeepRL-Lab)的DRL总结， 包括："[1]全面的深度强化学习书籍、资料、综述等学习资源; [2]. 阐述深度强化学习的基本原理、前沿算法、场景应用、竞赛分析、论文分享等专业知识; [3]. 分享最前沿的业界动态和行业发展趋势。[4]. 成为所有深度强化学习领域的研究者与爱好者交流平台"（以上四点，引用自其GitHub主页），支撑团队强大，总结相当全面，可以当DRL日常浏览资料。链接NeuronDance/DeepRL
+* OpenAI 的[Spinning Up in RL](https://spinningup.openai.com/en/latest/index.html), 其内容是从强化学习到深度强化学习的educational resource，内容相当全面，资料涵盖了从基本概念到关键论文再到动手实践方方面面。
+* [lilianweng 的博客](https://spinningup.openai.com/en/latest/index.html)内容是对机器学习中重要方法的survey。下面两个是RL方面很好的博客（1）[RL基础](https://lilianweng.github.io/lil-log/2018/02/19/a-long-peek-into-reinforcement-learning.html)；（2）[策略梯度总结](https://lilianweng.github.io/lil-log/2018/04/08/policy-gradient-algorithms.html)
+* 张楚珩的知乎专栏[强化学习前沿](https://zhuanlan.zhihu.com/reinforcementlearning)，解读RL重要和前沿论文。
+* [田渊栋的知乎专栏](https://zhuanlan.zhihu.com/yuandong)，其内容是研究生活、想法等的分享，对于想要从事研究工作的人很有参考价值.
+* [Sébastien Bubeck的博客](https://blogs.princeton.edu/imabandit/author/sebastien-bubeck/)内容是对各种学习、优化算法介绍，链接Sebastien Bubeck
+* ECKai 的[多智能体强化学习入门系列](https://zhuanlan.zhihu.com/p/53474965)，梳理清晰，紧抓核心，链接ECKai：多智能体强化学习入门（一）——基础知识与博弈。
+* [深度强化学习实验室(DeepRL-Lab)的DRL总结](https://github.com/NeuronDance/DeepRL)， 包括："[1]全面的深度强化学习书籍、资料、综述等学习资源; [2]. 阐述深度强化学习的基本原理、前沿算法、场景应用、竞赛分析、论文分享等专业知识; [3]. 分享最前沿的业界动态和行业发展趋势。[4]. 成为所有深度强化学习领域的研究者与爱好者交流平台"（以上四点，引用自其GitHub主页），支撑团队强大，总结相当全面，可以当DRL日常浏览资料。
 
 ### 5. python学习，强化学习代码实现、预训练Agent及工具箱
 
-* OpenAI baseline，openai/baselines
-* rllab，Welcome to rllab，Github网址rll/rllab
-* Stable Baselines，Stable-Baselines-Team/stable-baselines
-* RL Baselines Zoo，araffin/rl-baselines-zoo
-* DQN Adventure: DQN系列，从DQN到Rainbow，higgsfield/RL-Adventure
-* RL-Adventure-2: Policy Gradients系列，higgsfield/RL-Adventure-2
-* 策略评价算法系列，Temporal Difference Learning Algorithms for Policy Evaluation，chrodan/tdlearn
-S-RL Toolbox: Reinforcement Learning (RL) and State Representation Learning (SRL) Toolbox for Robotics，araffin/robotics-rl-srl
-* Awesome-Pytorch-list，其总结了github上使用pytorch实现各种算法的代码链接，例如不同的模型，实现，帮助库，教程等，bharathgs/Awesome-pytorch-list
-* Petros Christodoulou 的Deep-Reinforcement-Learning-Algorithms-with-PyTorch ，囊括了DRL中DQN、DDPG、PPO系列算法的Pytorch实现，链接https://github.com/p-christ/Deep-Reinforcement-Learning-Algorithms-with-PyTorch
-* UC 伯克利大学的Bair研究小组的并行深度强化学习开源项目（in Pytorch），用于解决中小规模的RL问题（例如OpenAI Five 打DOTA，用100个GPU并行训练）：astooke/rlpyt，简介博客网址：rlpyt: A Research Code Base for Deep Reinforcement Learning in PyTorch
-* 骆昊的Python-100-Days，学python的好教材，链接jackfrued/Python-100-Days
+* [OpenAI baseline](https://github.com/openai/baselines)
+* [rllab](https://github.com/rll/rllab)
+* [Stable Baselines](https://github.com/Stable-Baselines-Team/stable-baselines)
+* [RL Baselines Zoo](https://github.com/araffin/rl-baselines-zoo)
+* DQN Adventure: DQN系列，[从DQN到Rainbow](https://github.com/higgsfield/RL-Adventure)
+* RL-Adventure-2: [Policy Gradients系列](https://github.com/higgsfield/RL-Adventure-2)
+* 策略评价算法系列，[Temporal Difference Learning Algorithms for Policy Evaluation](https://github.com/chrodan/tdlearn)
+* [S-RL Toolbox: Reinforcement Learning (RL) and State Representation Learning (SRL) Toolbox for Robotics],(https://github.com/araffin/robotics-rl-srl)
+* Petros Christodoulou 的[Deep-Reinforcement-Learning-Algorithms-with-PyTorch](https://github.com/p-christ/Deep-Reinforcement-Learning-Algorithms-with-PyTorch)，囊括了DRL中DQN、DDPG、PPO系列算法的Pytorch实现.
+* UC 伯克利大学的Bair研究小组的[并行深度强化学习开源项目 in Pytorch](https://github.com/astooke/rlpyt)，用于解决中小规模的RL问题（例如OpenAI Five 打DOTA，用100个GPU并行训练）,[简介博客](https://bair.berkeley.edu/blog/2019/09/24/rlpyt/).
+* 骆昊的[Python-100-Days](https://github.com/jackfrued/Python-100-Days)，学python的好教材.
 
 ### 6.个人或研究团队主页
 
 个人：
-* Richard S. Sutton，提出TD等一系列重要算法及RL理论构建，链接Rich Sutton's Home Page
+* Richard S. Sutton，提出TD等一系列重要算法及RL理论构建.
 * D.P. Bertsekas，在动态规划等领域造诣深，链接Dimitri Bertsekas Homepage
 * David Silver, 与DeepMind团队一起打造AlphaGO，提出DDPG等一系列重要DeepRL算法，链接David Silver
 * Pieter Abbeel，RL在机器人控制等的应用，链接Pieter Abbeel--UC Berkeley--Covariant--Gradescope
