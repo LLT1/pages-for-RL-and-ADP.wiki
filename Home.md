@@ -10,9 +10,9 @@ Welcome to the pages-for-RL-and-ADP wiki!
 * Stephen Boyd 等人写的Applied Linear Algebra 和 Convex Optimization, 链接分别为1）Introduction to Applied Linear Algebra - Vectors, Matrices, and Least Squares，2）Convex Optimization - Boyd and Vandenberghe 
 * Trevor Hastie等人写的[Statistical Learning with Sparsity:The Lasso and Generalizations](http://web.stanford.edu/~hastie/StatLearnSparsity/index.html); 
 * Lan Goodfellow等人写的[Deep Learning](http://www.deeplearningbook.org/)；
-* D.P. Bertsekas写过很多关于优化、动态规划和强化学习的书，Nonlinear Programming，Neuro Dynamic Programming，Reinforcement Learning and Optimal Control等都是不错的书。书籍介绍参见作者的个人主页Untitled Document 
-* Christopher M. Bishop写的Pattern Recognition and Machine Learning，链接Christopher Bishop at Microsoft Research 
-* Shai Shalev-Shwartz， Shai Ben-David 的合著，Understanding Machine Learning: From Theory to Algorithms，链接https://www.cse.huji.ac.il/~shais/UnderstandingMachineLearning/index.html
+* D.P. Bertsekas写过很多关于优化、动态规划和强化学习的书，Nonlinear Programming，Neuro Dynamic Programming，Reinforcement Learning and Optimal Control等都是不错的书。[书籍介绍参见作者的个人主页](http://web.mit.edu/dimitrib/www/books.htm)
+* Christopher M. Bishop写的[Pattern Recognition and Machine Learning](https://www.microsoft.com/en-us/research/people/cmbishop/prml-book/) 
+* Shai Shalev-Shwartz， Shai Ben-David 的合著，[Understanding Machine Learning: From Theory to Algorithms](https://www.cse.huji.ac.il/~shais/UnderstandingMachineLearning/index.html)
 
 ### 2. 综述
 
