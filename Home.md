@@ -2,8 +2,100 @@ Welcome to the pages-for-RL-and-ADP wiki!
 ### 强化学习/自适应动态规划资料整理 
 前言：过去几年学习强化学习（Reinforcement Learning，RL）的过程中，得到不少博客，文章，公开课等的指导，受益良多。现在把自己看过的参考资料（网上能找到的）系统地归纳一下，作为几年来自己学习的一个总结。若能帮助到别人，也是一件好事。以下资料（以强化学习为主，机器学习等为辅）仅小结了强化学习丰富研究内容的冰山一角，仅供参考，欢迎补充。本文为个人总结，主要是以model-free RL方面的研究为主，将会持续更新。
 
-1. books
+1. books for RL and ML
 
 * Richard S. Sutton and Andrew G. Barto 写的[Reinforcement Learning: An Introduction，second edition](http://www.incompleteideas.net/book/the-book.html)，本书全面介绍了强化学习基础。以及[书中实验复现](https://github.com/ShangtongZhang/reinforcement-learning-an-introduction);
 * Csaba Szepesvári写的[Algorithms for Reinforcement Learning](https://sites.ualberta.ca/~szepesva/RLBook.html)，适合作为入门以及日常handbook使用;
 * Sham M. Kakade 等人的新书稿，尚未完成（目前是2019年10月27日的更新版本）：[Reinforcement Learning: Theory and Algorithms](https://rltheorybook.github.io/)，其内容将会覆盖最近提出的各种重要RL及DRL方法，侧重理论介绍，是本好书。和Kakade发的论文一样，属于精品.
+* Stephen Boyd 等人写的Applied Linear Algebra 和 Convex Optimization, 链接分别为1）Introduction to Applied Linear Algebra - Vectors, Matrices, and Least Squares，2）Convex Optimization - Boyd and Vandenberghe 
+* Trevor Hastie等人写的[Statistical Learning with Sparsity:The Lasso and Generalizations](http://web.stanford.edu/~hastie/StatLearnSparsity/index.html); 
+* Lan Goodfellow等人写的[Deep Learning](http://www.deeplearningbook.org/)；
+* D.P. Bertsekas写过很多关于优化、动态规划和强化学习的书，Nonlinear Programming，Neuro Dynamic Programming，Reinforcement Learning and Optimal Control等都是不错的书。书籍介绍参见作者的个人主页Untitled Document 
+* Christopher M. Bishop写的Pattern Recognition and Machine Learning，链接Christopher Bishop at Microsoft Research 
+* Shai Shalev-Shwartz， Shai Ben-David 的合著，Understanding Machine Learning: From Theory to Algorithms，链接https://www.cse.huji.ac.il/~shais/UnderstandingMachineLearning/index.html
+
+2. 综述
+
+* 策略评价算法综述：Christoph Dann, Gerhard Neumann and Jan Petters, Policy Evaluation with Temporal Differences: A Survey and Comparison，Journal of Machine Learning Research 15 (2014) 809-883，并且在github上有对应的代码实现，见本文五（7）。
+* AC方法综述：Ivo Grondman, Lucian Bus¸oniu, Gabriel A. D. Lopes, and Robert Babuˇska,  A Survey of Actor-Critic Reinforcement Learning: Standard and Natural Policy Gradients，IEEE TRANSACTIONS ON SYSTEMS, MAN, AND CYBERNETICS—PART C: APPLICATIONS AND REVIEWS, VOL. 42, NO. 6, NOV 2012.
+* 深度强化学习综述：Yuxi Li, Deep Reinforcement Learning: an Overview, arXiv, 26 Nov 2018, 论文链接，Deep Reinforcement Learning: An Overview，此外，该作者还写了一篇强化学习应用综述：Yuxi Li, Reinforcement Learning Applications,arXiv,Aug 2019, 论文链接，Reinforcement Learning Applications
+* 批次强化学习中的特征选择与学习：De-Rong Liu Hong-Liang Li Ding Wang, Feature Selection and Feature Learning for High-dimensional Batch Reinforcemen Learning: A Survey，International Journal of Automation and Computing，12(3), June 2015, 229-242.
+* 连续动作空间策略搜索，Sigaud, Olivier and Freek Stulp. Policy search in continuous action domains: an overview, Neural Networks , 2018，链接https://arxiv.org/pdf/1803.04706.pdf
+* 贝叶斯强化学习，Mohammad Ghavamzadeh, Shie Mannor, Joelle Pineau and Aviv Tamar，Bayesian Reinforcement Learning: A Survey，arXiv, 14 Sep 2016, 论文链接Bayesian Reinforcement Learning: A Survey
+* 逆强化学习（inverse RL）:  Saurabh Arora and Prashant Doshi, A Survey of Inverse Reinforcement Learning: Challenges, Methods and Progress, arXiv, 18 Jun 2018.
+
+3. 课程
+
+* Andrew Ng 在Cousera的机器学习：Machine Learning | Coursera，以及深度学习网易云课堂，他原先在斯坦福大学录的cs229机器学习很经典。
+* David Silver的强化学习：https://www.bilibili.com/video/av24060851
+* Stephen Boyd 的凸优化：https://www.bilibili.com/video/av8907218/，课程主页：Convex Optimization - Boyd and Vandenberghe
+* Hung-yi Lee的机器学习：课程主页Hung-yi Lee，b站机器学习2019视频https://www.bilibili.com/video/av46561029/
+* Dimitri P. Bertsekas的强化学习与最优控制：http://web.mit.edu/dimitrib/www/RLbook.html
+* 林田轩的机器学习基石：https://www.bilibili.com/video/av12463015/
+* 斯坦福大学cs229机器学习：Machine Learning
+* 伯克利大学cs294深度强化学习：https://www.bilibili.com/video/av21501169/ ，cs204-112 fal-2018课程主页：http://rail.eecs.berkeley.edu/deeprlcourse-fa18/
+* 伯克利大学cs287先进机器人，CS287 Fall 2015
+
+4.博客等
+
+* OpenAI 的Spinning Up in RL, 其内容是从强化学习到深度强化学习的educational resource，内容相当全面，资料涵盖了从基本概念到关键论文再到动手实践方方面面，链接Welcome to Spinning Up in Deep RL!
+* lilianweng 的博客内容是对RL的梳理，并有其他方向的介绍及总结。博客主页见Lil'Log，下面两个是RL方面很好的博客（1）RL基础见链接 A (Long) Peek into Reinforcement Learning；（2）策略梯度总结见链接 Policy Gradient Algorithms
+* 张楚珩的知乎专栏《强化学习前沿》，解读RL前沿论文，思路很清晰，链接强化学习前沿
+* Jonathan Hui 的博客也不错，内容更多的是关于深度学习、强化学习最新进展的一些方法解读及实现。链接Jonathan Hui blog
+* 爱可可爱生活的微博，其内容是论文及其他与研究相关资料的推荐
+* 田渊栋的知乎专栏，其内容是研究生活、想法等的分享，对于想要从事研究工作的人很有参考价值，链接远东轶事。
+* The Gradient，其内容是人工智能最新研究介绍，链接The Gradient
+* GradientScience，其内容集中于深度学习及机器学习领域，链接gradient science
+* Sébastien Bubeck的博客内容是对各种学习、优化算法介绍，链接Sebastien Bubeck
+* ECKai 的多智能体强化学习入门系列，梳理清晰，紧抓核心，链接ECKai：多智能体强化学习入门（一）——基础知识与博弈。可以结合书2013年的书《Multi-Agent Machine Learning: A Reinforcement Learning》一起看, 其中文译本:《多智能体机器学习：强化学习方法》，请留意该书不包括最近几年的新进展。
+* 深度强化学习实验室(DeepRL-Lab)的DRL总结， 包括："[1]全面的深度强化学习书籍、资料、综述等学习资源; [2]. 阐述深度强化学习的基本原理、前沿算法、场景应用、竞赛分析、论文分享等专业知识; [3]. 分享最前沿的业界动态和行业发展趋势。[4]. 成为所有深度强化学习领域的研究者与爱好者交流平台"（以上四点，引用自其GitHub主页），支撑团队强大，总结相当全面，可以当DRL日常浏览资料。链接NeuronDance/DeepRL
+
+5. python学习，强化学习代码实现、预训练Agent及工具箱
+
+* OpenAI baseline，openai/baselines
+* rllab，Welcome to rllab，Github网址rll/rllab
+* Stable Baselines，Stable-Baselines-Team/stable-baselines
+* RL Baselines Zoo，araffin/rl-baselines-zoo
+* DQN Adventure: DQN系列，从DQN到Rainbow，higgsfield/RL-Adventure
+* RL-Adventure-2: Policy Gradients系列，higgsfield/RL-Adventure-2
+* 策略评价算法系列，Temporal Difference Learning Algorithms for Policy Evaluation，chrodan/tdlearn
+S-RL Toolbox: Reinforcement Learning (RL) and State Representation Learning (SRL) Toolbox for Robotics，araffin/robotics-rl-srl
+* Awesome-Pytorch-list，其总结了github上使用pytorch实现各种算法的代码链接，例如不同的模型，实现，帮助库，教程等，bharathgs/Awesome-pytorch-list
+* Petros Christodoulou 的Deep-Reinforcement-Learning-Algorithms-with-PyTorch ，囊括了DRL中DQN、DDPG、PPO系列算法的Pytorch实现，链接https://github.com/p-christ/Deep-Reinforcement-Learning-Algorithms-with-PyTorch
+* UC 伯克利大学的Bair研究小组的并行深度强化学习开源项目（in Pytorch），用于解决中小规模的RL问题（例如OpenAI Five 打DOTA，用100个GPU并行训练）：astooke/rlpyt，简介博客网址：rlpyt: A Research Code Base for Deep Reinforcement Learning in PyTorch
+* 骆昊的Python-100-Days，学python的好教材，链接jackfrued/Python-100-Days
+
+6.个人或研究团队主页
+
+个人：
+* Richard S. Sutton，提出TD等一系列重要算法及RL理论构建，链接Rich Sutton's Home Page
+* D.P. Bertsekas，在动态规划等领域造诣深，链接Dimitri Bertsekas Homepage
+* David Silver, 与DeepMind团队一起打造AlphaGO，提出DDPG等一系列重要DeepRL算法，链接David Silver
+* Pieter Abbeel，RL在机器人控制等的应用，链接Pieter Abbeel--UC Berkeley--Covariant--Gradescope
+* Andrew Ng，其研究集中于机器学习，深度学习，NLP，机器人。链接https://www.andrewng.org/
+* Shalabh Bhatnagar，提出TD-AC等重要算法，RL理论构建，https://www.csa.iisc.ac.in/~shalabh/
+* F.L. Lewis，在自适应动态规划（近似动态规划）和RL领域，链接index1
+* Sergey Levine，RL在机器人控制等的应用，链接Sergey Levine
+* Jan Peters，RL在机器人控制等的应用，链接Intelligent Autonomous Systems
+* John N. Tsitsiklis，AC理论的构建着之一，链接John N. Tsitsiklis
+* Csaba Szepesvári，RL理论构建，链接Csaba Szepesvari's home page
+* A-M. Farahmand, 博士期间在阿尔伯塔大学RL研究小组专门研究强化学习正则化理论，链接Amir-massoud Farahmand 
+* Benjamin Van Roy，His research focuses on the design, analysis, and application of reinforcement learning algorithms，尤其从统计理论角度分析、设计强化学习算法，链接Benjamin Van Roy Home Page
+* Ronald Parr，提出LSPI，链接Ron Parr's Home Page，LSPI matlab实现：LSPI (Least-Squares Policy Iteration)，python实现：rhololkeolke/lspi-python
+* Bo Liu, 提出proximal TD，链接Bo Liu
+* John Schulman，提出TRPO，PPO，链接index
+* Shane Gu，其研究集中于Deep RL领域，链接Cambridge Machine Learning Group
+* Matthew W. Hoffman，链接Matthew W. Hoffman
+* Sham M. Kakade, 提出Natural Policy Gradient，链接Sham Machandranath Kakade
+* Martha White，链接Martha White
+* Michael L. Littman，链接Michael Littman's Home Page
+* Philip S. Thomas，其研究集中于RL算法的安全性及实用性，链接Philip S. Thomas
+* Remi Munos，链接Remi Munos
+* Thomas Degris，提出off-policy AC，链接Thomas Degris' Home Page
+* Shun-ichi Amari, 提出Natural gradient，dblp研究主页https://dblp.uni-trier.de/pers/hd/a/Amari:Shun=ichi
+-国外团队：
+* DeepMind，https://deepmind.com/about
+* UC 伯克利大学的Bair研究小组，Berkeley Artificial Intelligence Research Lab
+* OpenAI，OpenAI
+* 强化学习大学（其实是阿尔伯塔大学的称呼）的RLAI 研究小组Reinforcement Learning and Artificial Intelligence
+* Yoshua Bengio 领导的[MILA小组](https://mila.quebec/en/)
