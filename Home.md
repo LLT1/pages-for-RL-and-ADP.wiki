@@ -5,5 +5,5 @@ Welcome to the pages-for-RL-and-ADP wiki!
 1. books
 
 * Richard S. Sutton and Andrew G. Barto 写的[Reinforcement Learning: An Introduction，second edition](http://www.incompleteideas.net/book/the-book.html)，本书全面介绍了强化学习基础。以及[书中实验复现](https://github.com/ShangtongZhang/reinforcement-learning-an-introduction);
-Csaba Szepesvári写的Algorithms for Reinforcement Learning，适合作为入门以及日常handbook使用, 链接https://sites.ualberta.ca/~szepesva/RLBook.html
-Sham M. Kakade 等人的新书稿，尚未完成（目前是2019年10月27日的更新版本）：Reinforcement Learning: Theory and Algorithms，其内容将会覆盖最近提出的各种重要RL及DRL方法，侧重理论介绍，是本好书。和Kakade发的论文一样，属于精品。链接：https://rltheorybook.github.io/
+* Csaba Szepesvári写的[Algorithms for Reinforcement Learning](https://sites.ualberta.ca/~szepesva/RLBook.html)，适合作为入门以及日常handbook使用;
+* Sham M. Kakade 等人的新书稿，尚未完成（目前是2019年10月27日的更新版本）：[Reinforcement Learning: Theory and Algorithms](https://rltheorybook.github.io/)，其内容将会覆盖最近提出的各种重要RL及DRL方法，侧重理论介绍，是本好书。和Kakade发的论文一样，属于精品.
