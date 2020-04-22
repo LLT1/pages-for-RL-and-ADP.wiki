@@ -63,35 +63,35 @@ Welcome to the pages-for-RL-and-ADP wiki!
 ### 6.个人或研究团队主页
 
 个人：
-* Richard S. Sutton，提出TD等一系列重要算法及RL理论构建.
-* D.P. Bertsekas，在动态规划等领域造诣深，链接Dimitri Bertsekas Homepage
-* David Silver, 与DeepMind团队一起打造AlphaGO，提出DDPG等一系列重要DeepRL算法，链接David Silver
-* Pieter Abbeel，RL在机器人控制等的应用，链接Pieter Abbeel--UC Berkeley--Covariant--Gradescope
-* Andrew Ng，其研究集中于机器学习，深度学习，NLP，机器人。链接https://www.andrewng.org/
-* Shalabh Bhatnagar，提出TD-AC等重要算法，RL理论构建，https://www.csa.iisc.ac.in/~shalabh/
-* F.L. Lewis，在自适应动态规划（近似动态规划）和RL领域，链接index1
-* Sergey Levine，RL在机器人控制等的应用，链接Sergey Levine
-* Jan Peters，RL在机器人控制等的应用，链接Intelligent Autonomous Systems
-* John N. Tsitsiklis，AC理论的构建着之一，链接John N. Tsitsiklis
-* Csaba Szepesvári，RL理论构建，链接Csaba Szepesvari's home page
-* A-M. Farahmand, 博士期间在阿尔伯塔大学RL研究小组专门研究强化学习正则化理论，链接Amir-massoud Farahmand 
-* Benjamin Van Roy，His research focuses on the design, analysis, and application of reinforcement learning algorithms，尤其从统计理论角度分析、设计强化学习算法，链接Benjamin Van Roy Home Page
-* Ronald Parr，提出LSPI，链接Ron Parr's Home Page，LSPI matlab实现：LSPI (Least-Squares Policy Iteration)，python实现：rhololkeolke/lspi-python
-* Bo Liu, 提出proximal TD，链接Bo Liu
-* John Schulman，提出TRPO，PPO，链接index
-* Shane Gu，其研究集中于Deep RL领域，链接Cambridge Machine Learning Group
-* Matthew W. Hoffman，链接Matthew W. Hoffman
-* Sham M. Kakade, 提出Natural Policy Gradient，链接Sham Machandranath Kakade
-* Martha White，链接Martha White
-* Michael L. Littman，链接Michael Littman's Home Page
-* Philip S. Thomas，其研究集中于RL算法的安全性及实用性，链接Philip S. Thomas
-* Remi Munos，链接Remi Munos
-* Thomas Degris，提出off-policy AC，链接Thomas Degris' Home Page
-* Shun-ichi Amari, 提出Natural gradient，dblp研究主页https://dblp.uni-trier.de/pers/hd/a/Amari:Shun=ichi
+* [Richard S. Sutton](http://www.incompleteideas.net/)，提出TD等一系列重要算法及RL理论构建.
+* [D.P. Bertsekas](http://web.mit.edu/dimitrib/www/home.html)，在动态规划等领域造诣深.
+* [David Silver](http://www0.cs.ucl.ac.uk/staff/D.Silver/web/Home.html), 与DeepMind团队一起打造AlphaGO，提出DDPG等一系列重要DeepRL算法.
+* [Pieter Abbeel](https://people.eecs.berkeley.edu/~pabbeel/)，RL在机器人控制等的应用.
+* [Andrew Ng](https://www.andrewng.org/)，其研究集中于机器学习，深度学习，NLP，机器人控制，和Abbeel一起提出IRL。
+* [Shalabh Bhatnagar](https://www.csa.iisc.ac.in/~shalabh/)，提出TD-AC等重要算法，RL理论构建.
+* [F.L. Lewis](http://www.uta.edu/utari/acs/)，研究集中在自适应动态规划（近似动态规划）和RL领域.
+* [Sergey Levine](https://people.eecs.berkeley.edu/~svlevine/)，RL在机器人控制等的应用.
+* [Jan Peters](https://www.ias.informatik.tu-darmstadt.de/Member/JanPeters)，RL理论及在机器人控制中的应用.
+* [John N. Tsitsiklis](http://web.mit.edu/jnt/www/home.html)，AC理论的构建者之一.
+* [Csaba Szepesvári](https://sites.ualberta.ca/~szepesva/)，RL理论构建，他的书Algorithms for Reinforcement Learning很实用.
+* [A-M. Farahmand](http://academic.sologen.net/), 博士期间在阿尔伯塔大学RL研究小组专门研究强化学习正则化理论. 
+* [Benjamin Van Roy](https://web.stanford.edu/~bvr/)，His research focuses on the design, analysis, and application of reinforcement learning algorithms，尤其从统计理论角度分析、设计强化学习算法.
+* [Ronald Parr](https://users.cs.duke.edu/~parr/)，提出LSPI，[LSPI matlab实现](https://www2.cs.duke.edu/research/AI/LSPI/)，[python实现](https://github.com/rhololkeolke/lspi-python)
+* [Bo Liu](http://www.eng.auburn.edu/~bzl0056//), 提出proximal TD，ROTD等.
+* [John Schulman](http://joschu.net/)，提出TRPO，PPO.
+* [Shane Gu](http://sg717.user.srcf.net/)，其研究集中于Deep RL领域，如将DQN扩展到连续动作空间情形.
+* [Matthew W. Hoffman](http://mlg.eng.cam.ac.uk/hoffmanm/).
+* [Sham M. Kakade](https://homes.cs.washington.edu/~sham/), 提出Natural Policy Gradient等.
+* [Martha White.](http://homes.sice.indiana.edu/martha/research.html)
+* [Michael L. Littman](http://cs.brown.edu/~mlittman/).
+* [Philip S. Thomas](https://people.cs.umass.edu/~pthomas/)，其研究集中于RL算法的安全性及实用性.
+* [Remi Munos](http://researchers.lille.inria.fr/~munos/)
+* [Thomas Degris](http://people.bordeaux.inria.fr/degris/index.html)，提出off-policy AC.
+* [Shun-ichi Amari](https://dblp.uni-trier.de/pers/hd/a/Amari:Shun=ichi), 提出Natural gradient.
 
 国外团队：
-* DeepMind，https://deepmind.com/about
-* UC 伯克利大学的Bair研究小组，Berkeley Artificial Intelligence Research Lab
-* OpenAI，OpenAI
-* 强化学习大学（其实是阿尔伯塔大学的称呼）的RLAI 研究小组Reinforcement Learning and Artificial Intelligence
+* [DeepMind](https://deepmind.com/about)
+* UC 伯克利大学的[Bair研究小组](https://bair.berkeley.edu/index.html#header)
+* [OpenAI](https://openai.com/)
+* 强化学习大学（其实是阿尔伯塔大学的称呼）的[RLAI 研究小组](https://spaces.facsci.ualberta.ca/rlai/)
 * Yoshua Bengio 领导的[MILA小组](https://mila.quebec/en/)
