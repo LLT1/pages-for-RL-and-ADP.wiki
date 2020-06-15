@@ -13,6 +13,7 @@ Welcome to the pages-for-RL-and-ADP wiki!
 * D.P. Bertsekas写过很多关于优化、动态规划和强化学习的书，Nonlinear Programming，Neuro Dynamic Programming，Reinforcement Learning and Optimal Control等都是不错的书。书籍介绍参见作者的[个人主页](http://web.mit.edu/dimitrib/www/books.htm)
 * Christopher M. Bishop写的[Pattern Recognition and Machine Learning](https://www.microsoft.com/en-us/research/people/cmbishop/prml-book/) 
 * Shai Shalev-Shwartz， Shai Ben-David 的合著，[Understanding Machine Learning: From Theory to Algorithms](https://www.cse.huji.ac.il/~shais/UnderstandingMachineLearning/index.html)
+* 周志华等，[《机器学习理论导引》](https://cs.nju.edu.cn/zhouzh/)，又称‘宝箱书’。内容包括1、可学性，2、假设空间复杂度，3、泛化界，4、稳定性，5一致性，6、收敛率，7遗憾界，又称‘七种武器’。
 
 ### 2. 综述
 
@@ -89,9 +90,10 @@ Welcome to the pages-for-RL-and-ADP wiki!
 * [Thomas Degris](http://people.bordeaux.inria.fr/degris/index.html)，提出off-policy AC.
 * [Shun-ichi Amari](https://dblp.uni-trier.de/pers/hd/a/Amari:Shun=ichi), 提出Natural gradient.
 
-国外团队：
+### 7.国外团队：
 * [DeepMind](https://deepmind.com/about)
 * UC 伯克利大学的[Bair研究小组](https://bair.berkeley.edu/index.html#header)
 * [OpenAI](https://openai.com/)
 * 强化学习大学（其实是阿尔伯塔大学的称呼）的[RLAI 研究小组](https://spaces.facsci.ualberta.ca/rlai/)
 * Yoshua Bengio 领导的[MILA小组](https://mila.quebec/en/)
+* 牛津大学WhiRL团队[Whiteson Research Lab](http://whirl.cs.ox.ac.uk/)，他们在IJCAI上发表的 A Survey of RL Informed by Natural Language很有意思，RL+NLP可能是RL下一个突破点。
