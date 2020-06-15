@@ -97,3 +97,8 @@ Welcome to the pages-for-RL-and-ADP wiki!
 * 强化学习大学（其实是阿尔伯塔大学的称呼）的[RLAI 研究小组](https://spaces.facsci.ualberta.ca/rlai/)
 * Yoshua Bengio 领导的[MILA小组](https://mila.quebec/en/)
 * 牛津大学WhiRL团队[Whiteson Research Lab](http://whirl.cs.ox.ac.uk/)，他们在IJCAI上发表的 A Survey of RL Informed by Natural Language很有意思，RL+NLP可能是RL下一个突破点。
+
+### 8.具有挑战性的环境及比赛 
+* 强化学习泛化性能baseline：[Procgen Benchmark](https://github.com/openai/procgen)
+对应比赛[neurips-2020-procgen-competition](https://www.aicrowd.com/challenges/neurips-2020-procgen-competition/)
+
